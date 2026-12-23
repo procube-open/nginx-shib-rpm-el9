@@ -5,7 +5,7 @@ RUN groupadd -g 111 builder \
 ENV HOME=/home/builder
 WORKDIR ${HOME}
 
-ENV NGINX_VERSION=1.30.7-1.el9
+ENV NGINX_VERSION=1.30.9-1.el9
 RUN dnf -y update \
     && dnf -y install gcc make wget tar gzip patch rpm-build rpmdevtools \
         systemd-devel openssl-devel zlib-devel pcre2-devel \

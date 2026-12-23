@@ -1,6 +1,6 @@
 # nginx-shib-rpm-el9
 
-EL9 向け nginx RPM のビルド環境です。nginx 1.30.7 に Shibboleth
+EL9 向け nginx RPM のビルド環境です。nginx 1.30.9 に Shibboleth
 FastCGI authorizer、OpenResty LuaJIT2、lua-nginx-module、NDK、
 headers-more、AJP を組み込みます。LuaJIT2 と対応する lua-resty-core、
 lua-resty-lrucache は RPM 内に同梱します。Shibboleth SP 本体と FastCGI
